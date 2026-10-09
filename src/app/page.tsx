@@ -37,9 +37,15 @@ const structuredData = {
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday"],
       "opens": "09:00",
       "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Thursday",
+      "opens": "09:30",
+      "closes": "16:00"
     },
     {
       "@type": "OpeningHoursSpecification",
@@ -813,7 +819,7 @@ export default function Home() {
                 { day: "Monday", hours: "9:00 AM - 5:00 PM" },
                 { day: "Tuesday", hours: "9:00 AM - 5:00 PM" },
                 { day: "Wednesday", hours: "9:00 AM - 5:00 PM" },
-                { day: "Thursday", hours: "9:00 AM - 5:00 PM" },
+                { day: "Thursday", hours: "9:30 AM - 4:00 PM" },
                 { day: "Friday", hours: "9:00 AM - 5:00 PM" },
                 { day: "Saturday", hours: "Closed", closed: true },
                 { day: "Sunday", hours: "9:00 AM - 3:00 PM" },

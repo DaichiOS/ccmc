@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Karla } from "next/font/google";
 import "./globals.css";
+import MovingNotice from "./MovingNotice";
 
 const karla = Karla({
   variable: "--font-karla",
@@ -87,6 +88,7 @@ export default function RootLayout({
         className={`${karla.variable} antialiased font-sans`}
         style={{ fontFamily: 'var(--font-karla)' }}
       >
+        <MovingNotice />
         {children}
       </body>
     </html>

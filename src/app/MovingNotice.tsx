@@ -13,7 +13,7 @@ import { useEffect, useRef } from "react";
    globals.css (primary = brand blue, secondary = teal accent). */
 
 /* the first day the Campsie clinic is closed */
-const CLOSED_FROM = "Tuesday 15 December 2026";
+const CLOSED_FROM = "Wednesday 16 December 2026";
 const EPPING = {
   name: "Epping Medical Practice",
   line1: "G01, 12-14 Bridge Street",
